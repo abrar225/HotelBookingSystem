@@ -1,4 +1,3 @@
-
 # HotelBookingSystem
 
 The **HotelBookingSystem** is a web-based application designed to manage hotel bookings, reviews, and administrative functionalities. It allows users to search, book rooms, and leave reviews, while administrators can manage room listings, reviews, and user data.
@@ -28,7 +27,7 @@ The **HotelBookingSystem** is a web-based application designed to manage hotel b
    To get started, clone this repository to your local machine.
 
    ```bash
-   git clone https://github.com/your-username/HotelBookingSystem.git
+   git clone https://github.com/abrar225/HotelBookingSystem.git
    ```
 
 2. **Set up the database**:
