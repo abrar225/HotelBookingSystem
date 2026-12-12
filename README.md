@@ -23,6 +23,8 @@ The **HotelBookingSystem** is a web-based application designed to manage hotel b
 
 ### Prerequisites
 
+Open `WebApplication7.csproj` in Visual Studio. Configure `SMTP_USER` and `SMTP_PASSWORD` in the web server environment for confirmation emails. Use a dedicated development account.
+
 1. **Clone the repository**:
    To get started, clone this repository to your local machine.
 
