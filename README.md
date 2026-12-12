@@ -65,16 +65,3 @@ Open `WebApplication7.csproj` in Visual Studio. Configure `SMTP_USER` and `SMTP_
 * **Email Management**:
 
   * `sendemail(string email, string domain)`: Sends a confirmation email to the user.
-
-<!-- [2024-09-03T17:23:13] docs(readme): update project documentation and overview -->
-<!-- [2025-07-18T19:32:15] style: improve formatting and badge alignment -->
-<!-- [2025-11-20T09:01:53] docs(readme): update project documentation and overview -->
-<!-- [2026-01-06T15:34:13] docs(readme): update project documentation and overview -->
-<!-- [2026-01-25T12:34:15] style: improve formatting and badge alignment -->
-<!-- [2026-04-09T09:45:26] docs(readme): update project documentation and overview -->
-<!-- [2026-05-04T17:34:12] docs(readme): update project documentation and overview -->
-<!-- [2026-05-05T14:35:15] style: improve formatting and badge alignment -->
-<!-- [2026-05-18T14:00:01] style: improve formatting and badge alignment -->
-<!-- [2026-06-04T21:07:40] style: improve formatting and badge alignment -->
-<!-- [2026-06-12T10:31:34] docs(readme): update project documentation and overview -->
-<!-- [2026-07-18T21:20:33] docs(readme): update project documentation and overview -->
