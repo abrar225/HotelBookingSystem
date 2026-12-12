@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
@@ -220,9 +220,9 @@ namespace WebApplication7
             try
             {
                 string id = HttpContext.Current.Session["id1"].ToString();
-                MailMessage o = new MailMessage("mbilal1980@hotmail.com", email, "Confirm Email", "<div><a href = " + "\"" + domain + "/Home.aspx?id=" + Encrypt(id) + "\" > Click Here To Confirm Your Email </a></div> ");
+                MailMessage o = new MailMessage(System.Environment.GetEnvironmentVariable("SMTP_USER"), email, "Confirm Email", "<div><a href = " + "\"" + domain + "/Home.aspx?id=" + Encrypt(id) + "\" > Click Here To Confirm Your Email </a></div> ");
                 o.IsBodyHtml = true;
-                NetworkCredential netCred = new NetworkCredential("mbilal1980@hotmail.com", "QW[]14zx");
+                NetworkCredential netCred = new NetworkCredential(System.Environment.GetEnvironmentVariable("SMTP_USER"), System.Environment.GetEnvironmentVariable("SMTP_PASSWORD"));
                 SmtpClient smtpobj = new SmtpClient("smtp.live.com", 587);
                 smtpobj.EnableSsl = true;
                 smtpobj.Credentials = netCred;
