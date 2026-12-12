@@ -1,4 +1,6 @@
-# HotelBookingSystem
+<img src=".github/project-cover.svg" width="100%" alt="Hotel Booking · Browse rooms, book a stay and leave a review.">
+
+[Rooms](Rooms.aspx) · [Reservations](Booking.aspx) · [Reviews](Review.aspx.cs)
 
 The **HotelBookingSystem** is a web-based application designed to manage hotel bookings, reviews, and administrative functionalities. It allows users to search, book rooms, and leave reviews, while administrators can manage room listings, reviews, and user data.
 
